@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="26" passed="26" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-29T20:39:19 IST" name="Suite" finished-at="2026-11-29T20:39:38 IST" duration-ms="18728">
+    <groups>
+    </groups>
+    <test started-at="2026-11-29T20:39:19 IST" name="Test" finished-at="2026-11-29T20:39:38 IST" duration-ms="18728">
+      <class name="test.myBookingsTest">
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:34 IST" name="methodSetup" finished-at="2026-11-29T20:39:34 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.myBookingsTest.bookingsPageNavigation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="bookingsPageNavigation()[pri:1, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:34 IST" name="bookingsPageNavigation" finished-at="2026-11-29T20:39:34 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookingsPageNavigation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:34 IST" name="methodTearDown" finished-at="2026-11-29T20:39:34 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=bookingsPageNavigation status=SUCCESS method=myBookingsTest.bookingsPageNavigation()[pri:1, instance:test.myBookingsTest@536f2a7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:34 IST" name="methodSetup" finished-at="2026-11-29T20:39:34 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.myBookingsTest.viewDetailsButtonValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="viewDetailsButtonValidation()[pri:2, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:34 IST" name="viewDetailsButtonValidation" finished-at="2026-11-29T20:39:35 IST" duration-ms="565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewDetailsButtonValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:35 IST" name="methodTearDown" finished-at="2026-11-29T20:39:35 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=viewDetailsButtonValidation status=SUCCESS method=myBookingsTest.viewDetailsButtonValidation()[pri:2, instance:test.myBookingsTest@536f2a7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:35 IST" name="methodSetup" finished-at="2026-11-29T20:39:35 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.myBookingsTest.cancelButtonValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="cancelButtonValidation()[pri:3, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:35 IST" name="cancelButtonValidation" finished-at="2026-11-29T20:39:35 IST" duration-ms="48" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelButtonValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:35 IST" name="methodTearDown" finished-at="2026-11-29T20:39:35 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cancelButtonValidation status=SUCCESS method=myBookingsTest.cancelButtonValidation()[pri:3, instance:test.myBookingsTest@536f2a7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:35 IST" name="methodSetup" finished-at="2026-11-29T20:39:35 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.myBookingsTest.clearBookingsFunction()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="clearBookingsFunction()[pri:4, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:35 IST" name="clearBookingsFunction" finished-at="2026-11-29T20:39:35 IST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearBookingsFunction -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.myBookingsTest@536f2a7e]" started-at="2026-11-29T20:39:35 IST" name="methodTearDown" finished-at="2026-11-29T20:39:35 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clearBookingsFunction status=SUCCESS method=myBookingsTest.clearBookingsFunction()[pri:4, instance:test.myBookingsTest@536f2a7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+      </class> <!-- test.myBookingsTest -->
+      <class name="test.eventsTest">
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="methodSetup" finished-at="2026-11-29T20:39:31 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.eventsTest.eventsNavigation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="eventsNavigation()[pri:1, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="eventsNavigation" finished-at="2026-11-29T20:39:31 IST" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- eventsNavigation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="methodTearDown" finished-at="2026-11-29T20:39:31 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=eventsNavigation status=SUCCESS method=eventsTest.eventsNavigation()[pri:1, instance:test.eventsTest@312aa7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method signature="searchFunctionValidation()[pri:2, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="searchFunctionValidation" finished-at="2026-11-29T20:39:31 IST" duration-ms="591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchFunctionValidation -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="methodSetup" finished-at="2026-11-29T20:39:31 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.eventsTest.searchFunctionValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="methodTearDown" finished-at="2026-11-29T20:39:31 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchFunctionValidation status=SUCCESS method=eventsTest.searchFunctionValidation()[pri:2, instance:test.eventsTest@312aa7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="methodSetup" finished-at="2026-11-29T20:39:31 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.eventsTest.categoryFilterValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="categoryFilterValidation()[pri:3, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:31 IST" name="categoryFilterValidation" finished-at="2026-11-29T20:39:32 IST" duration-ms="745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- categoryFilterValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:32 IST" name="methodTearDown" finished-at="2026-11-29T20:39:32 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=categoryFilterValidation status=SUCCESS method=eventsTest.categoryFilterValidation()[pri:3, instance:test.eventsTest@312aa7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method signature="cityFilterValidation()[pri:4, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:32 IST" name="cityFilterValidation" finished-at="2026-11-29T20:39:33 IST" duration-ms="677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cityFilterValidation -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:32 IST" name="methodSetup" finished-at="2026-11-29T20:39:32 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.eventsTest.cityFilterValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="methodTearDown" finished-at="2026-11-29T20:39:33 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cityFilterValidation status=SUCCESS method=eventsTest.cityFilterValidation()[pri:4, instance:test.eventsTest@312aa7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="methodSetup" finished-at="2026-11-29T20:39:33 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.eventsTest.bookNowButtonValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="bookNowButtonValidation()[pri:5, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="bookNowButtonValidation" finished-at="2026-11-29T20:39:33 IST" duration-ms="679" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookNowButtonValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="methodTearDown" finished-at="2026-11-29T20:39:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=bookNowButtonValidation status=SUCCESS method=eventsTest.bookNowButtonValidation()[pri:5, instance:test.eventsTest@312aa7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method signature="priceValidation()[pri:6, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="priceValidation" finished-at="2026-11-29T20:39:33 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- priceValidation -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="methodSetup" finished-at="2026-11-29T20:39:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.eventsTest.priceValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="methodTearDown" finished-at="2026-11-29T20:39:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=priceValidation status=SUCCESS method=eventsTest.priceValidation()[pri:6, instance:test.eventsTest@312aa7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method signature="bookingFormValidation()[pri:7, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="bookingFormValidation" finished-at="2026-11-29T20:39:34 IST" duration-ms="858" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookingFormValidation -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:33 IST" name="methodSetup" finished-at="2026-11-29T20:39:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.eventsTest.bookingFormValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.eventsTest@312aa7c]" started-at="2026-11-29T20:39:34 IST" name="methodTearDown" finished-at="2026-11-29T20:39:34 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=bookingFormValidation status=SUCCESS method=eventsTest.bookingFormValidation()[pri:7, instance:test.eventsTest@312aa7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+      </class> <!-- test.eventsTest -->
+      <class name="test.homeTest">
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:26 IST" name="methodSetup" finished-at="2026-11-29T20:39:26 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.homeTest.browseButtonValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="browseButtonValidation()[pri:1, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:26 IST" name="browseButtonValidation" finished-at="2026-11-29T20:39:26 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browseButtonValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:26 IST" name="methodTearDown" finished-at="2026-11-29T20:39:26 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=browseButtonValidation status=SUCCESS method=homeTest.browseButtonValidation()[pri:1, instance:test.homeTest@c430e6c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:26 IST" name="methodSetup" finished-at="2026-11-29T20:39:26 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.homeTest.myBookingsButtonValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="myBookingsButtonValidation()[pri:2, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:26 IST" name="myBookingsButtonValidation" finished-at="2026-11-29T20:39:27 IST" duration-ms="742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBookingsButtonValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:27 IST" name="methodTearDown" finished-at="2026-11-29T20:39:27 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=myBookingsButtonValidation status=SUCCESS method=homeTest.myBookingsButtonValidation()[pri:2, instance:test.homeTest@c430e6c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method signature="viewAllValidation()[pri:3, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:27 IST" name="viewAllValidation" finished-at="2026-11-29T20:39:28 IST" duration-ms="748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewAllValidation -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:27 IST" name="methodSetup" finished-at="2026-11-29T20:39:27 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.homeTest.viewAllValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:28 IST" name="methodTearDown" finished-at="2026-11-29T20:39:28 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=viewAllValidation status=SUCCESS method=homeTest.viewAllValidation()[pri:3, instance:test.homeTest@c430e6c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:28 IST" name="methodSetup" finished-at="2026-11-29T20:39:28 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.homeTest.exploreButtonValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="exploreButtonValidation()[pri:4, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:28 IST" name="exploreButtonValidation" finished-at="2026-11-29T20:39:29 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exploreButtonValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:29 IST" name="methodTearDown" finished-at="2026-11-29T20:39:29 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=exploreButtonValidation status=SUCCESS method=homeTest.exploreButtonValidation()[pri:4, instance:test.homeTest@c430e6c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:29 IST" name="methodSetup" finished-at="2026-11-29T20:39:29 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.homeTest.bookNowButtonValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="bookNowButtonValidation()[pri:5, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:29 IST" name="bookNowButtonValidation" finished-at="2026-11-29T20:39:31 IST" duration-ms="1882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookNowButtonValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.homeTest@c430e6c]" started-at="2026-11-29T20:39:31 IST" name="methodTearDown" finished-at="2026-11-29T20:39:31 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=bookNowButtonValidation status=SUCCESS method=homeTest.bookNowButtonValidation()[pri:5, instance:test.homeTest@c430e6c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+      </class> <!-- test.homeTest -->
+      <class name="test.loginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:19 IST" name="setup" finished-at="2026-11-29T20:39:22 IST" duration-ms="3224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:22 IST" name="methodSetup" finished-at="2026-11-29T20:39:22 IST" duration-ms="22" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.loginTest.uiDisplayValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="uiDisplayValidation()[pri:1, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:22 IST" name="uiDisplayValidation" finished-at="2026-11-29T20:39:22 IST" duration-ms="97" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uiDisplayValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:22 IST" name="methodTearDown" finished-at="2026-11-29T20:39:23 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=uiDisplayValidation status=SUCCESS method=loginTest.uiDisplayValidation()[pri:1, instance:test.loginTest@28dcca0c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:23 IST" name="methodSetup" finished-at="2026-11-29T20:39:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.loginTest.registerRedirectionValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="registerRedirectionValidation()[pri:2, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:23 IST" name="registerRedirectionValidation" finished-at="2026-11-29T20:39:23 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerRedirectionValidation -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:23 IST" name="methodTearDown" finished-at="2026-11-29T20:39:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=registerRedirectionValidation status=SUCCESS method=loginTest.registerRedirectionValidation()[pri:2, instance:test.loginTest@28dcca0c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="methodSetup" finished-at="2026-11-29T20:39:24 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.loginTest.invalidLogin(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="invalidLogin" data-provider="loginData" finished-at="2026-11-29T20:39:24 IST" duration-ms="397" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abcd@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Abc@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="methodTearDown" finished-at="2026-11-29T20:39:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLogin status=SUCCESS method=loginTest.invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="methodSetup" finished-at="2026-11-29T20:39:24 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.loginTest.invalidLogin(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="invalidLogin" data-provider="loginData" finished-at="2026-11-29T20:39:24 IST" duration-ms="336" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abcd@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Ibrahim@321]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="methodTearDown" finished-at="2026-11-29T20:39:24 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLogin status=SUCCESS method=loginTest.invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="methodSetup" finished-at="2026-11-29T20:39:24 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.loginTest.invalidLogin(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:24 IST" name="invalidLogin" data-provider="loginData" finished-at="2026-11-29T20:39:25 IST" duration-ms="408" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[muhammedibrahim4084@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Abc@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:25 IST" name="methodTearDown" finished-at="2026-11-29T20:39:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLogin status=SUCCESS method=loginTest.invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:25 IST" name="methodSetup" finished-at="2026-11-29T20:39:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.loginTest.invalidLogin(java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:25 IST" name="invalidLogin" data-provider="loginData" finished-at="2026-11-29T20:39:25 IST" duration-ms="384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[muhammedibrahim4084@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[13544]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:25 IST" name="methodTearDown" finished-at="2026-11-29T20:39:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLogin status=SUCCESS method=loginTest.invalidLogin(java.lang.String,java.lang.String)[pri:3, instance:test.loginTest@28dcca0c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:25 IST" name="methodSetup" finished-at="2026-11-29T20:39:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.loginTest.validLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="validLogin()[pri:4, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:25 IST" name="validLogin" finished-at="2026-11-29T20:39:26 IST" duration-ms="806" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:26 IST" name="methodTearDown" finished-at="2026-11-29T20:39:26 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLogin status=SUCCESS method=loginTest.validLogin()[pri:4, instance:test.loginTest@28dcca0c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:test.loginTest@28dcca0c]" started-at="2026-11-29T20:39:37 IST" name="TearDown" finished-at="2026-11-29T20:39:38 IST" duration-ms="646" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- test.loginTest -->
+      <class name="test.adminTest">
+        <test-method signature="manageEventNavigation()[pri:1, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:35 IST" name="manageEventNavigation" finished-at="2026-11-29T20:39:36 IST" duration-ms="652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manageEventNavigation -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:35 IST" name="methodSetup" finished-at="2026-11-29T20:39:35 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.adminTest.manageEventNavigation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:36 IST" name="methodTearDown" finished-at="2026-11-29T20:39:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=manageEventNavigation status=SUCCESS method=adminTest.manageEventNavigation()[pri:1, instance:test.adminTest@72bc6553] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:36 IST" name="methodSetup" finished-at="2026-11-29T20:39:36 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.adminTest.addEvent()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="addEvent()[pri:2, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:36 IST" name="addEvent" finished-at="2026-11-29T20:39:37 IST" duration-ms="853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEvent -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:37 IST" name="methodTearDown" finished-at="2026-11-29T20:39:37 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addEvent status=SUCCESS method=adminTest.addEvent()[pri:2, instance:test.adminTest@72bc6553] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+        <test-method is-config="true" signature="methodSetup(java.lang.reflect.Method)[pri:0, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:37 IST" name="methodSetup" finished-at="2026-11-29T20:39:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.adminTest.logout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodSetup -->
+        <test-method signature="logout()[pri:3, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:37 IST" name="logout" finished-at="2026-11-29T20:39:37 IST" duration-ms="574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="methodTearDown(org.testng.ITestResult)[pri:0, instance:test.adminTest@72bc6553]" started-at="2026-11-29T20:39:37 IST" name="methodTearDown" finished-at="2026-11-29T20:39:37 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logout status=SUCCESS method=adminTest.logout()[pri:3, instance:test.adminTest@72bc6553] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodTearDown -->
+      </class> <!-- test.adminTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

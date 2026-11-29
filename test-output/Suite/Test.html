@@ -1,0 +1,210 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>26/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sun Nov 29 20:39:19 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>18 seconds (18728 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='test.eventsTest.eventsNavigation()'><b>eventsNavigation</b><br>Test class: test.eventsTest</td>
+<td></td>
+<td>0</td>
+<td>test.eventsTest@312aa7c</td></tr>
+<tr>
+<td title='test.eventsTest.categoryFilterValidation()'><b>categoryFilterValidation</b><br>Test class: test.eventsTest</td>
+<td></td>
+<td>0</td>
+<td>test.eventsTest@312aa7c</td></tr>
+<tr>
+<td title='test.eventsTest.priceValidation()'><b>priceValidation</b><br>Test class: test.eventsTest</td>
+<td></td>
+<td>0</td>
+<td>test.eventsTest@312aa7c</td></tr>
+<tr>
+<td title='test.homeTest.viewAllValidation()'><b>viewAllValidation</b><br>Test class: test.homeTest</td>
+<td></td>
+<td>0</td>
+<td>test.homeTest@c430e6c</td></tr>
+<tr>
+<td title='test.loginTest.registerRedirectionValidation()'><b>registerRedirectionValidation</b><br>Test class: test.loginTest</td>
+<td></td>
+<td>0</td>
+<td>test.loginTest@28dcca0c</td></tr>
+<tr>
+<td title='test.myBookingsTest.clearBookingsFunction()'><b>clearBookingsFunction</b><br>Test class: test.myBookingsTest</td>
+<td></td>
+<td>0</td>
+<td>test.myBookingsTest@536f2a7e</td></tr>
+<tr>
+<td title='test.loginTest.invalidLogin()'><b>invalidLogin</b><br>Test class: test.loginTest<br>Parameters: muhammedibrahim4084@gmail.com, 13544</td>
+<td></td>
+<td>0</td>
+<td>test.loginTest@28dcca0c</td></tr>
+<tr>
+<td title='test.homeTest.browseButtonValidation()'><b>browseButtonValidation</b><br>Test class: test.homeTest</td>
+<td></td>
+<td>0</td>
+<td>test.homeTest@c430e6c</td></tr>
+<tr>
+<td title='test.eventsTest.bookNowButtonValidation()'><b>bookNowButtonValidation</b><br>Test class: test.eventsTest</td>
+<td></td>
+<td>0</td>
+<td>test.eventsTest@312aa7c</td></tr>
+<tr>
+<td title='test.adminTest.addEvent()'><b>addEvent</b><br>Test class: test.adminTest</td>
+<td></td>
+<td>0</td>
+<td>test.adminTest@72bc6553</td></tr>
+<tr>
+<td title='test.homeTest.myBookingsButtonValidation()'><b>myBookingsButtonValidation</b><br>Test class: test.homeTest</td>
+<td></td>
+<td>0</td>
+<td>test.homeTest@c430e6c</td></tr>
+<tr>
+<td title='test.homeTest.exploreButtonValidation()'><b>exploreButtonValidation</b><br>Test class: test.homeTest</td>
+<td></td>
+<td>1</td>
+<td>test.homeTest@c430e6c</td></tr>
+<tr>
+<td title='test.eventsTest.cityFilterValidation()'><b>cityFilterValidation</b><br>Test class: test.eventsTest</td>
+<td></td>
+<td>0</td>
+<td>test.eventsTest@312aa7c</td></tr>
+<tr>
+<td title='test.eventsTest.searchFunctionValidation()'><b>searchFunctionValidation</b><br>Test class: test.eventsTest</td>
+<td></td>
+<td>0</td>
+<td>test.eventsTest@312aa7c</td></tr>
+<tr>
+<td title='test.adminTest.logout()'><b>logout</b><br>Test class: test.adminTest</td>
+<td></td>
+<td>0</td>
+<td>test.adminTest@72bc6553</td></tr>
+<tr>
+<td title='test.eventsTest.bookingFormValidation()'><b>bookingFormValidation</b><br>Test class: test.eventsTest</td>
+<td></td>
+<td>0</td>
+<td>test.eventsTest@312aa7c</td></tr>
+<tr>
+<td title='test.myBookingsTest.bookingsPageNavigation()'><b>bookingsPageNavigation</b><br>Test class: test.myBookingsTest</td>
+<td></td>
+<td>0</td>
+<td>test.myBookingsTest@536f2a7e</td></tr>
+<tr>
+<td title='test.loginTest.uiDisplayValidation()'><b>uiDisplayValidation</b><br>Test class: test.loginTest</td>
+<td></td>
+<td>0</td>
+<td>test.loginTest@28dcca0c</td></tr>
+<tr>
+<td title='test.myBookingsTest.viewDetailsButtonValidation()'><b>viewDetailsButtonValidation</b><br>Test class: test.myBookingsTest</td>
+<td></td>
+<td>0</td>
+<td>test.myBookingsTest@536f2a7e</td></tr>
+<tr>
+<td title='test.myBookingsTest.cancelButtonValidation()'><b>cancelButtonValidation</b><br>Test class: test.myBookingsTest</td>
+<td></td>
+<td>0</td>
+<td>test.myBookingsTest@536f2a7e</td></tr>
+<tr>
+<td title='test.loginTest.invalidLogin()'><b>invalidLogin</b><br>Test class: test.loginTest<br>Parameters: abcd@gmail.com, Abc@123</td>
+<td></td>
+<td>0</td>
+<td>test.loginTest@28dcca0c</td></tr>
+<tr>
+<td title='test.loginTest.invalidLogin()'><b>invalidLogin</b><br>Test class: test.loginTest<br>Parameters: abcd@gmail.com, Ibrahim@321</td>
+<td></td>
+<td>0</td>
+<td>test.loginTest@28dcca0c</td></tr>
+<tr>
+<td title='test.loginTest.invalidLogin()'><b>invalidLogin</b><br>Test class: test.loginTest<br>Parameters: muhammedibrahim4084@gmail.com, Abc@123</td>
+<td></td>
+<td>0</td>
+<td>test.loginTest@28dcca0c</td></tr>
+<tr>
+<td title='test.homeTest.bookNowButtonValidation()'><b>bookNowButtonValidation</b><br>Test class: test.homeTest</td>
+<td></td>
+<td>1</td>
+<td>test.homeTest@c430e6c</td></tr>
+<tr>
+<td title='test.adminTest.manageEventNavigation()'><b>manageEventNavigation</b><br>Test class: test.adminTest</td>
+<td></td>
+<td>0</td>
+<td>test.adminTest@72bc6553</td></tr>
+<tr>
+<td title='test.loginTest.validLogin()'><b>validLogin</b><br>Test class: test.loginTest</td>
+<td></td>
+<td>0</td>
+<td>test.loginTest@28dcca0c</td></tr>
+</table><p>
+</body>
+</html>
